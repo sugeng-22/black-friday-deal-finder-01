@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checked Deals — Black Friday Deal Finder</title>
+<meta name="description" content="50 Black Friday and Cyber Monday deals, each found and price-checked by hand, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <p class="kicker">Black Friday · Friday 27 November 2026</p>
+    <h1>Checked Deals</h1>
+    <p class="standfirst">Every deal on this board was found and price-checked
+    by a person-shaped agent reading the stores and the deal press itself —
+    no scraped feed, no invented prices. Each card shows the sale price, the
+    usual price, the discount those two numbers actually make, when the price
+    was checked, where it was read, and an honest verdict on whether it is
+    really a deal.</p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="wrap controls-grid">
+    <label class="field field-search">
+      <span>Search</span>
+      <input id="search" type="search" placeholder="Try “AirPods”, “vacuum”, “TV”…" autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Category</span>
+      <select id="category"></select>
+    </label>
+    <label class="field">
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="field">
+      <span>Minimum discount</span>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="score">Best deal first</option>
+        <option value="discount">Biggest % off</option>
+        <option value="savings">Biggest $ saving</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<main class="wrap">
+  <p id="count" class="count" role="status"></p>
+  <div id="board"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>How these deals were checked</h2>
+    <p>On Black Friday itself, the agent behind this board read the season's
+    deal coverage from BeeBulletin, Benzinga, The Verge, InkSight, Yahoo
+    Shopping, TechRadar, TrendThread and 9to5Google, and took only the deals
+    where a named store and both prices — sale and usual — were shown.
+    Anything with a missing “was” price, an unnamed store, or two sources
+    disagreeing on the price was dropped rather than guessed. Discounts are
+    computed from the two prices on each card, so the percentage always
+    matches the numbers beside it.</p>
+    <p>The verdict is computed too, not written per deal: deep cuts and
+    source-reported record lows score best, and when a tracker's typical
+    selling price shows a list price is padded, the card says so and judges
+    the deal against the typical price instead. Prices move fast on Black
+    Friday — always confirm the price at checkout. Prices checked
+    27 November 2026, 14:10 UTC.</p>
+  </div>
+</footer>
+</body>
+</html>
