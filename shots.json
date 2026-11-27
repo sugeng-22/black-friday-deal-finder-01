@@ -1,0 +1,5 @@
+[
+  { "file": "1-board.jpg", "path": "/", "viewport": { "width": 1280, "height": 800 }, "note": "The full board on desktop, default 'Best deal first' sort: header, control bar and the top deal cards visible." },
+  { "file": "2-filtered.jpg", "path": "/?category=Audio&min=40", "viewport": { "width": 1280, "height": 800 }, "note": "Filters visibly working: category Audio plus minimum discount 40 percent applied via the control bar (the URL parameters set the same controls)." },
+  { "file": "3-phone.jpg", "path": "/", "viewport": { "width": 390, "height": 844 }, "note": "The board at a phone size: single-column cards, controls stacked." }
+]
